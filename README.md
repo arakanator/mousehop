@@ -14,9 +14,8 @@ Logitech G HUB and other mouse customization software aren't compatible with
 MouseHop, because two programs controlling the mouse at once will fight over
 it. Quit or uninstall them before opening MouseHop.
 
-1. Go to the **Releases** section on the right side of this repository's main
-   page, open the latest release, and download `mousehop.exe` from its
-   **Assets** list.
+1. Go to the [latest release](https://github.com/arakanator/mousehop/releases/latest)
+   and download `mousehop.exe` from its **Assets** list.
 2. Put `mousehop.exe` somewhere permanent, for example
    `%LOCALAPPDATA%\MouseHop\mousehop.exe`. ("Start with Windows" points at
    wherever the exe is, so don't run it from Downloads and then move it.)
